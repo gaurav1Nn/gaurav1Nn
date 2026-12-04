@@ -1,67 +1,40 @@
-<!-- Improved GitHub README.md for Gaurav Nilawar -->
+<img src="banner.svg" width="100%" alt="Gaurav Nilawar. Data Science student building web apps and machine learning models. 450 LeetCode problems solved, one dot each.">
 
-<h1 align="center">
-  Hey there! 👋 I'm <span style="color:#4fc3f7">Gaurav Nilawar</span>
-</h1>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-17223B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-nilawar-99185b259/)
+[![Email](https://img.shields.io/badge/Email-17223B?style=flat-square&logo=gmail&logoColor=white)](mailto:nilawargaurav@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-17223B?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/YOUR-USERNAME)
 
-<p align="center">
-  <em>B.Tech (Data Science) @ Shri Ramdeobaba College of Engineering & Management</em><br>
-  <strong>Passionate about Web Development, Machine Learning & Problem Solving</strong>
-</p>
+I study Data Science at Shri Ramdeobaba College of Engineering & Management and spend most of my time turning ideas into small, working products. I'm **open to internships**, so if you're hiring, I'd love to hear from you.
 
----
+## Projects
 
-### 🚀 About Me
-- 🔭 Currently working on **Web Development** & **Data Structures and Algorithms (DSA)**
-- 🎓 Pursuing Data Science with a focus on real-world applications & innovative solutions
-- 💡 Enthusiastic about solving complex problems with clean and scalable solutions
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[Campus Connect](https://github.com/gaurav1Nn/YOUR-REPO)** | One plain sentence on what it does and who it helps. | Tech you used |
+| **[Medisen](https://github.com/gaurav1Nn/YOUR-REPO)** | One plain sentence on what it does and who it helps. | Tech you used |
+| **[ETHSF winning project](https://github.com/gaurav1Nn/YOUR-REPO)** | One plain sentence on what it does. | Tech you used |
 
----
+## Highlights
 
-### 📫 Connect with Me
-<p align="left">
-  <a href="https://www.linkedin.com/in/gaurav-nilawar-99185b259/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nilawargaurav@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/gaurav1Nn">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+- Won **ETHSF Hackathon 2025** with a decentralized platform
+- Built a disease prediction model with **80%+ accuracy**
+- Solved **450+ LeetCode problems**
 
----
+## Right now
 
-### 🛠️ Languages & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts,html,css,react,nodejs,express,mongodb,tailwind,vscode,git,docker,redis,prisma,neon" />
-</p>
+- Building full-stack apps with the MERN stack
+- Applying machine learning to real-world data
+- Practising data structures and algorithms
 
----
+## Tools
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,tailwind,prisma,python,cpp,java,docker,git&theme=dark&perline=13">
+  <img alt="TypeScript, JavaScript, React, Node.js, Express, MongoDB, Tailwind, Prisma, Python, C++, Java, Docker, Git" src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,tailwind,prisma,python,cpp,java,docker,git&theme=light&perline=13">
+</picture>
 
-<!--   <img src="https://github-readme-stats.vercel.app/api?username=gaurav1Nn&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p> -->
+## Activity
 
----
+<img src="https://streak-stats.demolab.com/?user=gaurav1Nn&background=F5F7FD&border=E2E7F5&stroke=E2E7F5&ring=3B5BDB&fire=3B5BDB&currStreakNum=17223B&sideNums=17223B&currStreakLabel=3B5BDB&sideLabels=56607A&dates=56607A&border_radius=22" alt="GitHub contribution streak">
 
-### 🔥 Current Focus
-- ✅ DSA Practice (450+ problems solved on LeetCode)
-- ✅ Full-Stack Projects using MERN Stack
-- ✅ Exploring AI/ML with real-world applications
-
----
-
-### 🏆 Achievements
-- 🥇 Winner - **ETHSF Hackathon 2025** for decentralized platform
-- 📊 Developed **Campus Connect** & **Medisen** with impactful features and real-world value
-- 🌐 80%+ accuracy in disease prediction ML model
-
----
-
-> "I believe in consistent learning and meaningful problem-solving. My goal is to grow in health, wealth, and happiness—both personally and professionally."
-
----
-
-⭐ Feel free to explore my repositories and connect with me. Let’s build something amazing together!
+<a href="https://git-wrapped.com/profiles/gaurav1Nn"><img src="https://git-wrapped.com/api/github/wrapped-card?username=gaurav1Nn&theme=0" width="100%" alt="My 2026 GitHub Wrapped"></a>
